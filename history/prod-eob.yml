@@ -1,7 +1,7 @@
 url: $SECRET_SITE_PROD_EOB
-status: up
-code: 200
-responseTime: 251
-lastUpdated: 2026-11-29T23:07:40.578Z
+status: down
+code: 503
+responseTime: 185
+lastUpdated: 2026-11-30T12:21:37.301Z
 startTime: 2026-10-08T11:50:52.576Z
 generator: Upptime <https://github.com/upptime/upptime>
