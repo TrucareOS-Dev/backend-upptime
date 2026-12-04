@@ -1,7 +1,7 @@
 url: $SECRET_SITE_PROD_TASK
 status: up
 code: 401
-responseTime: 228
-lastUpdated: 2026-12-03T23:11:52.004Z
+responseTime: 174
+lastUpdated: 2026-12-04T23:08:00.881Z
 startTime: 2026-10-08T11:49:36.590Z
 generator: Upptime <https://github.com/upptime/upptime>
