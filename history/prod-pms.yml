@@ -1,7 +1,7 @@
 url: $SECRET_SITE_PROD_PMS
-status: down
-code: 503
-responseTime: 238
-lastUpdated: 2026-12-15T11:38:10.266Z
+status: up
+code: 401
+responseTime: 43
+lastUpdated: 2026-12-15T12:10:37.681Z
 startTime: 2026-10-08T11:49:51.707Z
 generator: Upptime <https://github.com/upptime/upptime>
