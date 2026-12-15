@@ -60,18 +60,20 @@
     "url": "$SECRET_SITE_PROD_PMS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "prod-pms",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 207,
-    "timeDay": 229,
-    "timeWeek": 232,
-    "timeMonth": 208,
-    "timeYear": 207,
-    "dailyMinutesDown": {}
+    "time": 208,
+    "timeDay": 234,
+    "timeWeek": 233,
+    "timeMonth": 209,
+    "timeYear": 208,
+    "dailyMinutesDown": {
+      "2026-12-15": 0
+    }
   },
   {
     "name": "Prod JOB",
