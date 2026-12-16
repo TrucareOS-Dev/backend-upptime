@@ -1,7 +1,7 @@
 url: $SECRET_SITE_PROD_AUTH
 status: up
 code: 401
-responseTime: 104
-lastUpdated: 2026-12-15T23:09:59.139Z
+responseTime: 363
+lastUpdated: 2026-12-16T23:06:46.065Z
 startTime: 2026-10-08T11:49:06.143Z
 generator: Upptime <https://github.com/upptime/upptime>
